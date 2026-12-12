@@ -1,0 +1,2 @@
+Proje programlarının sorunsuz çalışabilmesi için programın okuyacağı dosyanın programla aynı dosyadı olup tam adını girmerlisiniz
+(Örn: test.txt) veya programa dosyanın bulunduğu tam adresi girmelisiniz (Örn: /home/mert-baran-soykan/Desktop/egitim-ve-projeler/03-cpp/AbraProjeler/test.txt).

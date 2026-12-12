@@ -1,0 +1,11 @@
+En çok kullanılan kelime: Bugün
+Kelime sayısı: 18
+Cümle sayısı: 4
+Ortalama kelime uzuluğu: 5.77778
+Metin Analiz Süresi(mikrosaniye): 201
+Kelime Arama Süresi(mikrosaniye): 6917824
+Aradığınız kelime: Bugün
+Aradığınız kelimenin metin içinde geçme sayısı: 2
+Değişim yaptığınız kelime: Yarın
+Metninizin güncel hali: Yarın hava çok güzel. Kod yazmak çok keyifli! Yarın yeni bir fonksiyon yazdım. Kod yazmak gerçekten eğlenceli mi? 
+Kelime Değiştirme Süresi(mikrosaniye): 12442328

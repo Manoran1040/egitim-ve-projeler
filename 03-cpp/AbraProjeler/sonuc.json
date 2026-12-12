@@ -1,0 +1,28 @@
+{
+    "A,B ve C Kümelerinin Çalışma Süreleri Sırasıyla (mikrosaniye): ": [
+        4,
+        5,
+        2
+    ],
+    "A-B Kümesi:": [
+        10,
+        7,
+        3,
+        56,
+        91,
+        60
+    ],
+    "B-A Kümesi:": [
+        19,
+        5,
+        73,
+        100,
+        31
+    ],
+    "C = A∩B Kümesi:": [
+        14,
+        88,
+        42,
+        25
+    ]
+}

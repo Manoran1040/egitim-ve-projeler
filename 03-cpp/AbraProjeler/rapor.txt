@@ -1,0 +1,6 @@
+Girdiğiniz dosyanın adı: test.txt
+Orijinal metin: Bugün hava çok güzel. Kod yazmak çok keyifli! Bugün yeni bir fonksiyon yazdım. Kod yazmak gerçekten eğlenceli mi?
+Sifrelenmis metin: Bdsçj pzcz üim sçatl. Kiu bzakzm üim mtboşlo! Bdsçj btjo yoğ şijmgobij bzauök. Kiu bzakzm stğütmetj trltjvtlo ko?
+Çözülmüş metin: Bugün hava çok güzel. Kod yazmak çok keyifli! Bugün yeni bir fonksiyon yazdım. Kod yazmak gerçekten eğlenceli mi?
+Metnin şifrelenme süresi(mikrosaniye): 207
+Metnin çözülme süresi(mikrosaniye): 173
